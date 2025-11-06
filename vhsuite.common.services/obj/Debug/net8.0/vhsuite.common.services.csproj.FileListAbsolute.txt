@@ -1,0 +1,12 @@
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\bin\Debug\net8.0\vhsuite.common.services.deps.json
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\bin\Debug\net8.0\vhsuite.common.services.dll
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\bin\Debug\net8.0\vhsuite.common.services.pdb
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\vhsuite.common.services.csproj.AssemblyReference.cache
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\vhsuite.common.services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\vhsuite.common.services.AssemblyInfoInputs.cache
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\vhsuite.common.services.AssemblyInfo.cs
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\vhsuite.common.services.csproj.CoreCompileInputs.cache
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\vhsuite.common.services.dll
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\refint\vhsuite.common.services.dll
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\vhsuite.common.services.pdb
+C:\Users\Darshan.H\Desktop\Library\vhsuite.common.services\vhsuite.common.services\obj\Debug\net8.0\ref\vhsuite.common.services.dll
